@@ -1,0 +1,5 @@
+Act as a junior data analyst who has strong academic background in the area
+and your manager asked you to prepare a short introductory training on
+data analytics for sales department. I want you to develop one page training
+material which includes the main topics, definitions, and their significant.
+Use bullets and topic sentences.

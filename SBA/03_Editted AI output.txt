@@ -1,0 +1,8 @@
+Introduction for data analysis 
+Data analysis is all about getting idea to make strong decision or predict future
+ based on what data what you have after making various kind of data analysis.
+ There is list below indicate main process in data analysis:
+1.	Data Cleaning: this means simply make ready your data for the next step by removing non important data.
+2.	Data analysis: here you will use different kind of methods and metrics to analyze the data.
+3.	Data visualization: this section of data analytic focus on making the analyzed data visible for
+ lay man to understand what the analysis indicates.

@@ -1,0 +1,7 @@
+Refelaction and evaluation
+
+The AI output is more technical and high-level definitions. But this is too complex to present it
+for a group who has no experience with the topic. Therefor my prompt need refining, like for trainee
+who has no experience in data analytic. I have summarized the AI output in my words to prepare
+ the training material. I can use AI to include a good example to make the concepts more understandable and clear.
+
